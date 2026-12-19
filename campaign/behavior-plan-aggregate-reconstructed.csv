@@ -1,0 +1,3 @@
+group,scenario,target_count,emails_sent,emails_opened,links_clicked,submissions,provenance
+A,Finance-themed simulation,60,60,52,33,17,Reconstructed from existing synthetic modeled events
+B,Developer-platform simulation,60,60,42,23,5,Reconstructed from existing synthetic modeled events

@@ -1,0 +1,12 @@
+campaign_id,email,time,message,details
+3,,2026-12-19T08:33:53.653758995Z,Campaign Created,
+3,dana.brooks@target.se-lab.test,2026-12-19T08:33:53.775136176Z,Email Sent,
+3,lena.fisher@target.se-lab.test,2026-12-19T08:33:53.853410765Z,Email Sent,
+3,priya.nair@target.se-lab.test,2026-12-19T08:33:53.935618152Z,Email Sent,
+3,priya.nair@target.se-lab.test,2026-12-19T08:36:37.282518929Z,Email Opened,"{""payload"":{""rid"":[""b9H34HT""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+3,dana.brooks@target.se-lab.test,2026-12-19T08:36:50.463816914Z,Email Opened,"{""payload"":{""rid"":[""ZhaUggd""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+3,lena.fisher@target.se-lab.test,2026-12-19T08:38:16.756373557Z,Email Opened,"{""payload"":{""rid"":[""FvrJ4Vv""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+3,priya.nair@target.se-lab.test,2026-12-19T08:38:22.960268237Z,Clicked Link,"{""payload"":{""rid"":[""b9H34HT""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+3,priya.nair@target.se-lab.test,2026-12-19T08:39:35.840904874Z,Clicked Link,"{""payload"":{""rid"":[""b9H34HT""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+3,priya.nair@target.se-lab.test,2026-12-19T08:39:52.931993109Z,Clicked Link,"{""payload"":{""rid"":[""b9H34HT""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+3,priya.nair@target.se-lab.test,2026-12-19T08:40:19.196238958Z,Clicked Link,"{""payload"":{""rid"":[""b9H34HT""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"

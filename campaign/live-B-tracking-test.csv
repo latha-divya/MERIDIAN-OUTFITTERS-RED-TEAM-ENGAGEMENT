@@ -1,0 +1,8 @@
+campaign_id,email,time,message,details
+4,,2026-12-19T08:47:52.008880298Z,Campaign Created,
+4,kwame.osei@target.se-lab.test,2026-12-19T08:47:52.054944596Z,Email Sent,
+4,omar.reyes@target.se-lab.test,2026-12-19T08:47:52.121592393Z,Email Sent,
+4,omar.reyes@target.se-lab.test,2026-12-19T08:48:10.457735791Z,Email Opened,"{""payload"":{""rid"":[""lyLQCP2""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+4,omar.reyes@target.se-lab.test,2026-12-19T08:48:53.300232001Z,Clicked Link,"{""payload"":{""rid"":[""lyLQCP2""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+4,kwame.osei@target.se-lab.test,2026-12-19T08:49:23.843222627Z,Email Opened,"{""payload"":{""rid"":[""w3uqN7U""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"
+4,kwame.osei@target.se-lab.test,2026-12-19T08:50:00.579017336Z,Clicked Link,"{""payload"":{""rid"":[""w3uqN7U""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0""}}"

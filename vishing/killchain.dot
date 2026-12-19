@@ -1,0 +1,43 @@
+digraph killchain {
+    rankdir=LR;
+    labelloc="t";
+    label="MERIDIAN — Defensive Social Engineering Threat Model";
+    fontsize=16;
+
+    node [
+        shape=box,
+        style="rounded",
+        fontname="Helvetica",
+        fontsize=10
+    ];
+
+    recon [
+        label="Threat Reconnaissance\nMITRE: T1592, T1595\nDefensive review of exposure"
+    ];
+
+    identity [
+        label="Identity Information Risk\nMITRE: T1589.003\nProtect employee information"
+    ];
+
+    email [
+        label="Email Threat Awareness\nMITRE: T1566.002\nRecognize suspicious links"
+    ];
+
+    voice [
+        label="Voice Threat Awareness\nMITRE: T1598.004\nRecognize suspicious calls"
+    ];
+
+    response [
+        label="Participant Response\nVerify independently\nStop and report"
+    ];
+
+    analysis [
+        label="Synthetic Event Analysis\nReview simulated results\nNo real data collected"
+    ];
+
+    objective [
+        label="Training Outcome\nImprove awareness\nStrengthen reporting"
+    ];
+
+    recon -> identity -> email -> voice -> response -> analysis -> objective;
+}

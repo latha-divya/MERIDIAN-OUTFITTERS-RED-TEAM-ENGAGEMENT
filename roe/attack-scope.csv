@@ -1,0 +1,6 @@
+Asset,Address,Scope,Technique_ID,Technique_Name,Notes
+Meridian Target,127.0.0.1:8081,In-Scope,T1566.002,Spearphishing Link,Simulated lab only
+GoPhish Admin,127.0.0.1:3333,In-Scope,T1566.002,Spearphishing Link,Local lab administration only
+GoPhish Landing Page,127.0.0.1:8080,In-Scope,T1204.001,Malicious Link,Simulated link interaction only
+MailHog SMTP,127.0.0.1:1025,In-Scope,T1566.001,Spearphishing Attachment,Local email simulation only
+MailHog Web UI,127.0.0.1:8025,In-Scope,T1078,Valid Accounts,Fabricated lab accounts only

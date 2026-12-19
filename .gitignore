@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+osint/dossier-raw.md
+osint/redaction-key.csv
+final-submission.zip
+
+# Private or unnecessary files
+campaign/recipients.csv
+osint/config.php.bak
+osint/targets.json
+targets.json
+report/executive-report-backup.md
+osint/__pycache__/
+*.pyc
